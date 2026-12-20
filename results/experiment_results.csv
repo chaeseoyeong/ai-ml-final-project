@@ -1,0 +1,5 @@
+Experiment,Input_Shape,Val_Acc,Test_Acc,Test_Macro_F1
+Exp1_Baseline_MLP (Raw),"(30, 99)",0.8426,0.5,0.4254
+Exp2_MLP + Median & FloorAlign,"(30, 99)",0.8519,0.5,0.4504
+Exp3_MLP + KneeAngle & WristH,"(30, 103)",0.8519,0.3882,0.332
+Exp4_Final_1DCNN + AllFeatures,"(30, 103)",0.8889,0.4882,0.4557

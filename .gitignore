@@ -1,0 +1,9 @@
+data/raw_videos/
+data/test_videos/
+*.mp4
+*.mov
+*.MOV
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
